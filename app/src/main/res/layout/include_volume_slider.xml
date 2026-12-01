@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_volume_slider_container"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_pill_glass"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="4dp"
+    android:paddingEnd="8dp">
+
+    <ImageButton
+        android:id="@+id/btn_volume_mute"
+        android:layout_width="29dp"
+        android:layout_height="match_parent"
+        android:background="@android:color/transparent"
+        android:contentDescription="@string/cd_mute_unmute"
+        android:padding="4dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ic_volume_mute" />
+
+    <!-- Volume down: step down -->
+    <ImageButton
+        android:id="@+id/btn_volume_down"
+        android:layout_width="29dp"
+        android:layout_height="match_parent"
+        android:background="@android:color/transparent"
+        android:contentDescription="@string/cd_volume_down"
+        android:padding="4dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ic_volume_down" />
+
+    <!-- 0..100% volume level bar (display only) -->
+    <FrameLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_marginStart="3dp"
+        android:layout_marginEnd="3dp"
+        android:layout_weight="1">
+
+        <!-- Fallback ProgressBar for accessibility/tests + custom themed level bar -->
+        <ProgressBar
+            android:id="@+id/widget_volume_bar"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="4dp"
+            android:layout_gravity="center_vertical"
+            android:max="100"
+            android:progress="67"
+            android:visibility="gone" />
+
+        <ImageView
+            android:id="@+id/widget_volume_slider_image"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:contentDescription="@string/cd_volume_level"
+            android:scaleType="fitXY" />
+    </FrameLayout>
+
+    <!-- Volume up: step up -->
+    <ImageButton
+        android:id="@+id/btn_volume_up"
+        android:layout_width="29dp"
+        android:layout_height="match_parent"
+        android:background="@android:color/transparent"
+        android:contentDescription="@string/cd_volume_up"
+        android:padding="4dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ic_volume_up" />
+
+    <TextView
+        android:id="@+id/widget_volume_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="2dp"
+        android:minWidth="31dp"
+        android:gravity="end"
+        android:text="@string/preview_volume_percent"
+        android:textColor="#D9FFFFFF"
+        android:textSize="11sp"
+        android:textStyle="bold" />
+
+    <ImageButton
+        android:id="@+id/btn_sleep_timer"
+        android:layout_width="28dp"
+        android:layout_height="match_parent"
+        android:layout_marginStart="4dp"
+        android:background="@android:color/transparent"
+        android:contentDescription="@string/cd_sleep_timer"
+        android:padding="4dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ic_sleep_timer" />
+
+    <ImageButton
+        android:id="@+id/btn_audio_output"
+        android:layout_width="28dp"
+        android:layout_height="match_parent"
+        android:layout_marginStart="2dp"
+        android:background="@android:color/transparent"
+        android:contentDescription="@string/cd_audio_output"
+        android:padding="4dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ic_audio_output" />
+</LinearLayout>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Media Pulse Widget</string>
+    <string name="widget_description">Universal media control widget with 30s seek, volume, themes, and audio source switching for Spotify, Libby, and Audible.</string>
+    <string name="cd_widget_backdrop">Widget theme backdrop</string>
+    <string name="cd_open_widget_settings">Open Widget Settings</string>
+    <string name="cd_album_cover_art">Album cover art</string>
+    <string name="cd_shuffle">Shuffle</string>
+    <string name="cd_rewind_30">Rewind 30 seconds</string>
+    <string name="cd_previous_track">Previous track</string>
+    <string name="cd_play_pause">Play or Pause</string>
+    <string name="cd_next_track">Next track</string>
+    <string name="cd_fast_forward_30">Fast forward 30 seconds</string>
+    <string name="cd_like_track">Like track</string>
+    <string name="cd_toggle_volume_slider">Toggle volume slider</string>
+    <string name="cd_mute_unmute">Mute or unmute</string>
+    <string name="cd_volume_down">Volume down</string>
+    <string name="cd_volume_level">Volume level</string>
+    <string name="cd_volume_up">Volume up</string>
+    <string name="cd_sleep_timer">Cycle sleep timer</string>
+    <string name="cd_sleep_timer_badge">Active sleep timer</string>
+    <string name="cd_audio_output">Switch audio output</string>
+    <string name="cd_previous_app_row">Previous app row</string>
+    <string name="cd_next_app_row">Next app row</string>
+    <string name="cd_audio_source">Audio source</string>
+    <string name="preview_source_badge">SPOTIFY • NOW PLAYING</string>
+    <string name="preview_track_title">Starlight Odyssey (Deluxe Remaster)</string>
+    <string name="preview_track_artist">The Midnight &amp; Timecop1983</string>
+    <string name="preview_track_album">Endless Summer Sessions</string>
+    <string name="preview_time_elapsed">01:08</string>
+    <string name="preview_time_total">04:02</string>
+    <string name="preview_volume_percent">67%</string>
+    <string name="preview_source_spotify">Spotify</string>
+</resources>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/transparent"
+    android:padding="2dp">
+
+    <RelativeLayout
+        android:id="@+id/widget_card_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top">
+
+        <!-- Dynamic High-Craft Theme Backdrop (adapts height to content container) -->
+        <ImageView
+            android:id="@+id/widget_backdrop_image"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_alignTop="@id/widget_content_container"
+            android:layout_alignBottom="@id/widget_content_container"
+            android:contentDescription="@string/cd_widget_backdrop"
+            android:scaleType="fitXY" />
+
+        <LinearLayout
+            android:id="@+id/widget_content_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="14dp">
+
+            <include layout="@layout/widget_section_track_info" />
+
+            <include layout="@layout/widget_section_progress_bar" />
+
+            <include layout="@layout/widget_section_transport_controls" />
+
+            <include layout="@layout/widget_section_volume_slider" />
+
+            <include layout="@layout/widget_section_source_launchers" />
+        </LinearLayout>
+
+        <!-- SETTINGS BUTTON: Pinned to top-right corner of the widget background -->
+        <ImageButton
+            android:id="@+id/btn_widget_settings"
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:layout_alignTop="@id/widget_content_container"
+            android:layout_alignEnd="@id/widget_content_container"
+            android:layout_marginTop="14dp"
+            android:layout_marginEnd="14dp"
+            android:alpha="0.45"
+            android:background="@drawable/bg_pill_glass"
+            android:contentDescription="@string/cd_open_widget_settings"
+            android:padding="8dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_settings_gear" />
+    </RelativeLayout>
+</FrameLayout>
